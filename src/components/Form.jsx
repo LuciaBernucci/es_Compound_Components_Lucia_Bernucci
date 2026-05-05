@@ -1,3 +1,6 @@
+import Button from "./Button"
+import Input from "./Input"
+
 export default function Form({children}){
     return(
         <>
@@ -6,3 +9,6 @@ export default function Form({children}){
     )
 
 }
+
+Form.Input=Input;
+Form.Button=Button;
